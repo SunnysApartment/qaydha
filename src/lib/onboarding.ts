@@ -5,6 +5,8 @@ export type Onboarding = {
   welcomed?: boolean
   tours?: Record<string, number | 'done'>
   seen?: string[]
+  /** The newest version whose "What's new" this account has seen. */
+  news?: string
 }
 
 const union = (a: string[] = [], b: string[]) => [...new Set([...a, ...b])]

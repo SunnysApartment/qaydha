@@ -589,6 +589,8 @@ export const en = {
   'settings.clearPhoneHint': 'Removes the copy kept for using the app offline. Your account keeps everything.',
   'settings.cleared': 'Cleared.',
   'app.version': 'Version {x}',
+  'news.title': 'What’s new',
+  'news.ok': 'Got it',
   'bell.count': '{n} thing needs attention|{n} things need attention',
   'bell.title': 'Needs attention',
   'bell.empty': 'Nothing is overdue or due today.',

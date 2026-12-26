@@ -2,15 +2,17 @@ import { createContext, useContext, useEffect, useRef, useState, type CSSPropert
 import { useLocation, useNavigate } from 'react-router'
 import { X } from 'lucide-react'
 import { Logo } from '@/components/Logo'
+import { WhatsNew } from '@/components/WhatsNew'
 import { Button } from '@/components/ui/button'
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog'
+import { NEWS, newer, newsSince } from '@/help/whatsNew'
 import { db, run } from '@/lib/data'
 import { newTours, resumeAt, tourAt, tourDone, welcomedWith, type Onboarding } from '@/lib/onboarding'
 import { usePrefs } from '@/lib/prefs'
 import { TOUR_NAMES, TOURS, type Tour, type TourName } from '@/lib/tours'
 
-type Ctx = { state: Onboarding | null; startTour: (id: TourName) => void; showWelcome: () => void }
-const OnboardingContext = createContext<Ctx>({ state: null, startTour: () => {}, showWelcome: () => {} })
+type Ctx = { state: Onboarding | null; startTour: (id: TourName) => void; showWelcome: () => void; showNews: () => void }
+const OnboardingContext = createContext<Ctx>({ state: null, startTour: () => {}, showWelcome: () => {}, showNews: () => {} })
 export const useOnboarding = () => useContext(OnboardingContext)
 
 /** The welcome (first sign-in), the guided tours and "new guide" offers, with progress saved to the account. */
@@ -18,6 +20,7 @@ export function OnboardingProvider({ userId, children }: { userId: string; child
   const [state, setState] = useState<Onboarding | null>(null)
   const [running, setRunning] = useState<{ id: TourName; step: number } | null>(null)
   const [welcome, setWelcome] = useState(false)
+  const [allNews, setAllNews] = useState(false)
 
   useEffect(() => {
     let alive = true
@@ -37,16 +40,27 @@ export function OnboardingProvider({ userId, children }: { userId: string; child
   }
 
   const showWelcomeNow = welcome || (!!state && !state.welcomed && !running)
-  const offer = state && !showWelcomeNow && !running ? newTours(state, TOUR_NAMES)[0] as TourName | undefined : undefined
+  // Opened from Settings: every version. After an update: what this account has not seen yet.
+  const news = allNews ? NEWS : state?.welcomed && !showWelcomeNow && !running ? newsSince(state.news) : []
+  // Someone new starts with today's version, so nothing in it is news to them.
+  const welcomed = (o: Onboarding) => ({ ...welcomedWith(o, TOUR_NAMES), news: NEWS[0].version })
+  const offer = state && !showWelcomeNow && !running && !news.length ? newTours(state, TOUR_NAMES)[0] as TourName | undefined : undefined
 
   return (
-    <OnboardingContext.Provider value={{ state, startTour, showWelcome: () => setWelcome(true) }}>
+    <OnboardingContext.Provider value={{ state, startTour, showWelcome: () => setWelcome(true), showNews: () => setAllNews(true) }}>
       {children}
       {showWelcomeNow && state && (
         <Welcome
-          onTour={() => { save(welcomedWith(state, TOUR_NAMES)); startTour('menu') }}
-          onSkip={() => { save(welcomedWith(state, TOUR_NAMES)); setWelcome(false) }}
+          onTour={() => { save(welcomed(state)); startTour('menu') }}
+          onSkip={() => { save(welcomed(state)); setWelcome(false) }}
         />
+      )}
+      {news.length > 0 && (
+        <WhatsNew news={news} onClose={() => {
+          setAllNews(false)
+          // never back to an older version: a tab still on yesterday's app may be the one closing it
+          if (state && newer(NEWS[0].version, state.news ?? '')) save({ ...state, news: NEWS[0].version })
+        }} />
       )}
       {offer && state && (
         <NewGuide id={offer} onShow={() => { save(tourDone(state, offer)); startTour(offer) }} onLater={() => save(tourDone(state, offer))} />

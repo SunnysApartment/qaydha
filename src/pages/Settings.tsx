@@ -5,6 +5,7 @@ import { CurrencySelect, ErrorBox, Field, Loading, str } from '@/components/comm
 import { AppVersion } from '@/components/AppVersion'
 import { BackupSection } from '@/components/BackupSection'
 import { InstallSection } from '@/components/InstallSection'
+import { useOnboarding } from '@/components/tour/Onboarding'
 import { Button } from '@/components/ui/button'
 import { Dialog, DialogContent, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog'
 import { Input } from '@/components/ui/input'
@@ -39,6 +40,7 @@ export default function Settings() {
 
   const themes: Theme[] = ['light', 'dark', 'system']
   const unsent = useOutbox().length
+  const { showNews } = useOnboarding()
   const logOut = () => {
     if (unsent > 0 && !confirm(countText(t('auth.unsent'), unsent, lang))) return
     void signOut()
@@ -94,7 +96,10 @@ export default function Settings() {
           {t('auth.signOut')}
         </Button>
       )}
-      <AppVersion className="text-muted-foreground" />
+      <div className="flex flex-col items-center">
+        <AppVersion className="text-muted-foreground" />
+        <Button variant="link" size="sm" onClick={showNews}>{t('news.title')}</Button>
+      </div>
     </div>
   )
 }

@@ -1119,11 +1119,13 @@ export const GUIDES: Guide[] = [
       en: [
         'A new version of Qaydha has been downloaded. Tap "Reload" in the bar to start using it.',
         'To be safe, finish what you are typing before you reload.',
+        'After an update with something new, "What’s new" opens once and tells you what changed. To read it again, tap "What’s new" at the bottom of Settings.',
         'If a page says "Couldn’t load this page. Reload to get the latest version.", reload it the same way.',
       ],
       ar: [
         'نسخة جديدة من قيدها جاهزة. اضغط «إعادة التحميل» في الشريط لتبدأ باستخدامها.',
         'احتياطًا، أنهِ ما تكتبه قبل إعادة التحميل.',
+        'بعد تحديث فيه شيء جديد، تظهر نافذة «ما الجديد» مرة واحدة وتخبرك بما تغيّر. ولقراءتها مرة أخرى، اضغط «ما الجديد» أسفل الإعدادات.',
         'إن قالت صفحة «تعذر تحميل هذه الصفحة. أعد التحميل للحصول على أحدث نسخة.»، فأعد تحميلها بالطريقة نفسها.',
       ],
     },
