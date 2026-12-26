@@ -1,5 +1,6 @@
 import { useEffect, useState, type FormEvent } from 'react'
 import type { AuthError } from '@supabase/supabase-js'
+import { AppVersion } from '@/components/AppVersion'
 import { Field } from '@/components/common'
 import { Logo } from '@/components/Logo'
 import { PasswordInput } from '@/components/PasswordInput'
@@ -233,6 +234,7 @@ export default function Login() {
           </>
         )}
       </div>
+      <AppVersion className="text-white/80" />
     </div>
   )
 }

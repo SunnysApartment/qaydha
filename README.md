@@ -3,6 +3,7 @@
 # Qaydha · قيدها
 
 [![Checks](https://github.com/SunnysApartment/qaydha/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/SunnysApartment/qaydha/actions/workflows/deploy.yml)
+[![Version](https://img.shields.io/github/package-json/v/SunnysApartment/qaydha?label=version&color=4778FF)](CHANGELOG.md)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-103BCB)](LICENSE)
 [![Brand: all rights reserved](https://img.shields.io/badge/brand-all_rights_reserved-101C3D)](BRAND.md)
 

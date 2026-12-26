@@ -797,6 +797,7 @@ export const GUIDES: Guide[] = [
         'Notifications: turn on the bell at the top to see what is overdue or due today. The bell plays a short sound once when something new lands in it, while the app is open; turn the sound off in the same place (it is kept on each phone). Before you first tap the page, the browser keeps it silent, so the sound plays on your first tap.',
         'This page also has Money (base currency, exchange rates and categories), Family, Backup and Data & privacy. Each has its own guide.',
         '"Clear this phone’s saved data" removes the copy kept for working offline. Your account keeps everything.',
+        'The version of the app you are using is at the bottom of this page, and on the sign-in page. Mention it when you report a problem.',
       ],
       ar: [
         'الإعدادات هي المكان الذي تختار فيه شكل التطبيق وطريقة عمله. اختياراتك تُحفظ مع حسابك، فيفتح التطبيق بالشكل نفسه على كل هاتف تسجّل الدخول منه.',
@@ -808,6 +809,7 @@ export const GUIDES: Guide[] = [
         'التنبيهات: فعّل الجرس أعلى الصفحة لترى ما هو متأخر أو مستحق اليوم. ويُصدر الجرس صوتًا قصيرًا مرة واحدة عند وصول شيء جديد إليه والتطبيق مفتوح، ويمكنك إيقاف الصوت من المكان نفسه (يُحفظ على كل هاتف وحده). وقبل أول لمسة للصفحة يبقيها المتصفح صامتة، فيُسمع الصوت عند أول لمسة.',
         'في هذه الصفحة أيضًا: المال (العملة الأساسية وأسعار الصرف والفئات)، والعائلة، والنسخة الاحتياطية، والبيانات والخصوصية. ولكل منها دليل خاص.',
         '«مسح البيانات المحفوظة على هذا الجهاز» يحذف النسخة المحفوظة لاستخدام التطبيق دون إنترنت. حسابك يحتفظ بكل شيء.',
+        'رقم إصدار التطبيق الذي تستخدمه مكتوب أسفل هذه الصفحة، وفي صفحة تسجيل الدخول. اذكره عندما تبلّغ عن مشكلة.',
       ],
     },
   },

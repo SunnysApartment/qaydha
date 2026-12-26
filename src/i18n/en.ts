@@ -588,6 +588,7 @@ export const en = {
   'settings.clearPhone': 'Clear this phone\'s saved data',
   'settings.clearPhoneHint': 'Removes the copy kept for using the app offline. Your account keeps everything.',
   'settings.cleared': 'Cleared.',
+  'app.version': 'Version {x}',
   'bell.count': '{n} thing needs attention|{n} things need attention',
   'bell.title': 'Needs attention',
   'bell.empty': 'Nothing is overdue or due today.',

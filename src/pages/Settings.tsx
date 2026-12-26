@@ -2,6 +2,7 @@ import { useMemo, useState, type FormEvent } from 'react'
 import { Pencil, Plus, Trash2 } from 'lucide-react'
 import { useNavigate } from 'react-router'
 import { CurrencySelect, ErrorBox, Field, Loading, str } from '@/components/common'
+import { AppVersion } from '@/components/AppVersion'
 import { BackupSection } from '@/components/BackupSection'
 import { InstallSection } from '@/components/InstallSection'
 import { Button } from '@/components/ui/button'
@@ -93,6 +94,7 @@ export default function Settings() {
           {t('auth.signOut')}
         </Button>
       )}
+      <AppVersion className="text-muted-foreground" />
     </div>
   )
 }
