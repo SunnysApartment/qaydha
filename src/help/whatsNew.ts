@@ -5,6 +5,12 @@ export type News = { version: string; date: string; en: string[]; ar: string[] }
 
 export const NEWS: News[] = [
   {
+    version: '1.1.1',
+    date: '2026-12-26',
+    en: ['A new look for "Sign out" at the bottom of Settings.'],
+    ar: ['شكل جديد لزر «تسجيل الخروج» أسفل الإعدادات.'],
+  },
+  {
     version: '1.1.0',
     date: '2026-12-26',
     en: [

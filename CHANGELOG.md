@@ -4,6 +4,10 @@ Every version of Qaydha, newest first. The app shows its version at the bottom o
 
 The first number changes for a new generation of the app, the second for new features, and the third for fixes.
 
+## 1.1.1 (26 December 2026)
+
+- A new look for "Sign out" at the bottom of Settings.
+
 ## 1.1.0 (26 December 2026)
 
 - **What's new:** after an update with something new, the app shows once what changed. It is also at the bottom of Settings.

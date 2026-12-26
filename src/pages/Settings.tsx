@@ -1,5 +1,5 @@
 import { useMemo, useState, type FormEvent } from 'react'
-import { Pencil, Plus, Trash2 } from 'lucide-react'
+import { LogOut, Pencil, Plus, Trash2 } from 'lucide-react'
 import { useNavigate } from 'react-router'
 import { CurrencySelect, ErrorBox, Field, Loading, str } from '@/components/common'
 import { AppVersion } from '@/components/AppVersion'
@@ -92,8 +92,8 @@ export default function Settings() {
       {supabase && <BackupSection />}
 
       {supabase && (
-        <Button variant="outline" className="self-start" onClick={logOut}>
-          {t('auth.signOut')}
+        <Button variant="outline" className="h-11 self-center rounded-full border-destructive/40 bg-card px-8 text-destructive hover:bg-destructive/10 hover:text-destructive dark:border-destructive/40" onClick={logOut}>
+          <LogOut className="rtl:-scale-x-100" />{t('auth.signOut')}
         </Button>
       )}
       <div className="flex flex-col items-center">
