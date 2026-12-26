@@ -1,0 +1,15 @@
+name: An idea
+description: Something Qaydha could do, or do better.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: Tell the everyday story, such as "I pay the doorman every month and forget the amount".
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could the app help?

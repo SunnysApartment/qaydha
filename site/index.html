@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>Qaydha: know what you can spend today</title>
+  <meta name="description" content="A free money app for everyday life in Egypt. Write down your salary, bills and gam3ya, and see what is safe to spend each day until the month ends.">
+  <meta name="theme-color" content="#103BCB">
+  <meta property="og:title" content="Qaydha · قيدها">
+  <meta property="og:description" content="Know what you can spend today. A free money app for everyday life in Egypt.">
+  <meta property="og:image" content="https://sunnysapartment.github.io/qaydha/img/link-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="ar" href="ar/">
+  <link rel="icon" href="img/favicon.png">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#more">Skip to what the app does</a>
+  <header class="blue">
+    <nav class="bar" aria-label="Main">
+      <a href="./"><img src="img/qaydha-logo-horizontal-white.svg" alt="Qaydha" width="2608" height="1140"></a>
+      <a class="wide" href="#start">How to start</a>
+      <a class="wide" href="#questions">Questions</a>
+      <a href="ar/" lang="ar" hreflang="ar">العربية</a>
+    </nav>
+    <div class="hero">
+      <div>
+        <h1>Know what you can spend today</h1>
+        <p class="intro">Qaydha counts your salary, bills, installments and gam3ya, then tells you what is safe to spend each day until the month ends.</p>
+        <div class="actions">
+          <a class="button" href="https://qaydha.sunnysapartment.com/">Start free</a>
+          <a href="#try">Try it on your own month</a>
+        </div>
+        <p class="promise">Free. No adverts. No bank connection.</p>
+      </div>
+      <div class="phone">
+        <img src="img/en-dashboard.webp" width="780" height="1688" alt="The dashboard on a phone: balance, what is still to pay, and what is safe to spend a day">
+        <p class="callout"><span>Safe to spend</span> <b>EGP 3,832 a day</b></p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="try" class="try" hidden>
+      <div>
+        <h2>Try it on your own month</h2>
+        <p class="lead">Three numbers are enough to see it. Nothing you write here is saved or sent.</p>
+      </div>
+      <form>
+        <label for="have">Money you have now</label><input id="have" type="number" inputmode="decimal" min="0" max="99999999" step="any" value="9000">
+        <label for="coming">Still coming in this month</label><input id="coming" type="number" inputmode="decimal" min="0" max="99999999" step="any" value="1500">
+        <label for="bills">Bills still to pay</label><input id="bills" type="number" inputmode="decimal" min="0" max="99999999" step="any" value="3600">
+        <output for="have coming bills" data-ok="a day is safe to spend" data-short="short before the month ends"><b></b> <span></span></output>
+        <p class="days">Days left this month, with today: <b></b></p>
+        <p class="next">Qaydha does this every day, from what you write down. <a href="https://qaydha.sunnysapartment.com/">Start free</a></p>
+      </form>
+    </section>
+
+    <section class="story" id="more">
+      <div>
+        <h2>No bill gets forgotten</h2>
+        <p class="lead">Every bill and subscription sits in one list with its next date. Tap Mark paid, and next month's is already there. Anything late shows in red.</p>
+        <p class="lead">Electricity, water, gas and internet have a page of their own.</p>
+      </div>
+      <img class="shot" src="img/en-recurring.webp" width="780" height="1688" loading="lazy" alt="A list of bills, each with its amount, its next date and a Mark paid button">
+    </section>
+
+    <section class="duo">
+      <div>
+        <h2>Remember who owes you</h2>
+        <p class="lead">Lent a friend 3,000 and got 1,200 back? Every part is written down, with what is left. The same goes for what you owe.</p>
+        <img class="shot" src="img/en-loans.webp" width="780" height="1688" loading="lazy" alt="Loans page: Tarek borrowed EGP 3,000, paid back 1,200 and still owes 1,800">
+      </div>
+      <div>
+        <h2>Know when your gam3ya turn comes</h2>
+        <p class="lead">What you have paid in, when the next payment is, and the month the money is yours.</p>
+        <img class="shot" src="img/en-gam3ya.webp" width="780" height="1688" loading="lazy" alt="A gam3ya with 4 of 10 months paid, and the turn coming in February">
+      </div>
+    </section>
+
+    <section class="story navy">
+      <div>
+        <h2>See where it really went</h2>
+        <p class="lead">Groceries, transport, eating out: each with its share of your month. Look at one month, a whole year, or a forecast of the months ahead.</p>
+      </div>
+      <img class="shot" src="img/en-reports-dark.webp" width="780" height="1688" loading="lazy" alt="December's report in dark mode: income, expenses and each category's share">
+    </section>
+
+    <section>
+      <h2>And the rest of what you carry in your head</h2>
+      <dl class="rest">
+        <div><dt>Wallets</dt><dd>Cash, cards and Vodafone Cash, each with its own balance.</dd></div>
+        <div><dt>Savings goals</dt><dd>How much to put aside each month to get there on time.</dd></div>
+        <div><dt>Installments</dt><dd>What is paid, what is left, and when the next one is due.</dd></div>
+        <div><dt>Freelance work</dt><dd>Your clients, your projects, and the payments still to come.</dd></div>
+        <div><dt>Car</dt><dd>Fuel, tips and repairs, and how far each litre takes you.</dd></div>
+        <div><dt>Family</dt><dd>A page for each person, with what you spend on them.</dd></div>
+        <div><dt>Lists</dt><dd>Shopping, pharmacy, tasks and notes.</dd></div>
+        <div><dt>Calendar</dt><dd>Money, home and work dates together.</dd></div>
+      </dl>
+    </section>
+
+    <section class="both">
+      <h2>In Arabic, in English, and with no internet</h2>
+      <p class="lead">Change the language with one tap and the whole page turns around. No signal? Write your expense anyway, and it is sent when you are back online.</p>
+      <div class="screens">
+        <img src="img/en-desktop-dashboard.webp" width="2560" height="1720" loading="lazy" alt="The dashboard on a computer, in English">
+        <img src="img/ar-recurring.webp" width="780" height="1688" loading="lazy" alt="The bills page on a phone, in Arabic">
+      </div>
+    </section>
+
+    <section class="private">
+      <h2>Your money stays your business</h2>
+      <dl class="rest">
+        <div><dt>It never touches your bank</dt><dd>You write the amounts yourself. It never asks for a card number or a bank password.</dd></div>
+        <div><dt>No adverts, no tracking</dt><dd>What you write is not sold or shared.</dd></div>
+        <div><dt>Locked to your account</dt><dd>No other account can see it. Add a PIN to keep the app closed on your phone too.</dd></div>
+        <div><dt>Yours to take or delete</dt><dd>Download a copy whenever you like, or delete your account and everything in it.</dd></div>
+      </dl>
+      <p><a href="privacy.html">Read the privacy page</a></p>
+    </section>
+
+    <section class="start" id="start">
+      <h2>Start in three steps</h2>
+      <ol class="steps">
+        <li><h3>Open it</h3><p>It works in the browser on your phone or computer. There is nothing to download.</p></li>
+        <li><h3>Create a free account</h3><p>All you need is an email. Not sure yet? Tap Try the demo and look around with sample data.</p></li>
+        <li><h3>Write your first line</h3><p>Your coffee, your salary, or the next bill. Then add Qaydha to your home screen, and it opens like any app.</p></li>
+      </ol>
+      <a class="button solid" href="https://qaydha.sunnysapartment.com/">Start free</a>
+    </section>
+
+    <section class="questions" id="questions">
+      <h2>Questions people ask</h2>
+      <div>
+        <details><summary>Is it really free?</summary><p>Yes. There is no paid plan and there are no adverts. Qaydha is a community project.</p></details>
+        <details><summary>Does it work on iPhone and Android?</summary><p>Yes, in the browser on both, and you can add it to your home screen. Apps for the App Store and Google Play are planned.</p></details>
+        <details><summary>Do I have to write everything myself?</summary><p>You write your spending as it happens. Bills, salaries and gam3ya are written once, and the app brings each one back when it is due.</p></details>
+        <details><summary>Can I use more than one currency?</summary><p>Yes. Keep a wallet or a bill in another currency, and the totals are shown in your main one.</p></details>
+        <details><summary>What if I stop using it?</summary><p>Download a copy of your data from Settings, then delete your account from your profile. Everything in it goes with it.</p></details>
+      </div>
+    </section>
+
+    <section class="roadmap" id="roadmap">
+      <h2>What comes next</h2>
+      <p class="lead">Use it in your browser today. The apps come after, with no date set yet.</p>
+      <ol>
+        <li class="done">Web app for phones and computers <span>Ready now</span></li>
+        <li>App for iPhone and iPad <span>Planned</span></li>
+        <li>App for Android <span>Planned</span></li>
+      </ol>
+    </section>
+  </main>
+
+  <div class="blue last">
+    <h2><span>Write it down.</span> <span>See where it went.</span></h2>
+    <a class="button" href="https://qaydha.sunnysapartment.com/">Start free</a>
+    <img src="img/qaydha-mark-white.svg" width="1142" height="1139" alt="">
+  </div>
+
+  <footer>
+    <p>Qaydha's name, logo and brand were sketched and designed by Khaled Omar.<br>© 2026 Khaled Omar. All rights reserved for the brand; the code is open.</p>
+    <p><a href="privacy.html">Privacy</a><a href="https://github.com/SunnysApartment/qaydha">Source code</a><a href="https://github.com/SunnysApartment/qaydha/blob/main/CONTRIBUTING.md">Take part</a></p>
+  </footer>
+</body>
+</html>

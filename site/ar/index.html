@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>قيدها: اعرف تقدر تصرف كام النهارده</title>
+  <meta name="description" content="تطبيق مجاني لفلوسك اليومية في مصر. اكتب راتبك وفواتيرك وجمعياتك، واعرف المتاح للصرف كل يوم حتى نهاية الشهر.">
+  <meta name="theme-color" content="#103BCB">
+  <meta property="og:title" content="قيدها · Qaydha">
+  <meta property="og:description" content="اعرف تقدر تصرف كام النهارده. تطبيق مجاني لفلوسك اليومية في مصر.">
+  <meta property="og:image" content="https://sunnysapartment.github.io/qaydha/img/link-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="en" href="../">
+  <link rel="icon" href="../img/favicon.png">
+  <link rel="stylesheet" href="../site.css">
+  <script src="../site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#more">انتقل إلى ما يقدمه التطبيق</a>
+  <header class="blue">
+    <nav class="bar" aria-label="القائمة الرئيسية">
+      <a href="./"><img src="../img/qaydha-logo-horizontal-white.svg" alt="قيدها" width="2608" height="1140"></a>
+      <a class="wide" href="#start">كيف تبدأ</a>
+      <a class="wide" href="#questions">أسئلة</a>
+      <a href="../" lang="en" hreflang="en">English</a>
+    </nav>
+    <div class="hero">
+      <div>
+        <h1>اعرف تقدر تصرف كام النهارده</h1>
+        <p class="intro">قيدها يحسب راتبك وفواتيرك وأقساطك وجمعياتك، ثم يقول لك المتاح للصرف كل يوم حتى نهاية الشهر.</p>
+        <div class="actions">
+          <a class="button" href="https://qaydha.sunnysapartment.com/">ابدأ مجانًا</a>
+          <a href="#try">جرّبه على شهرك</a>
+        </div>
+        <p class="promise">مجاني. دون إعلانات. ودون ربط بحسابك البنكي.</p>
+      </div>
+      <div class="phone">
+        <img src="../img/ar-dashboard.webp" width="780" height="1688" alt="الصفحة الرئيسية على الهاتف: الرصيد، والمستحق دفعه، والمتاح للصرف يوميًا">
+        <p class="callout"><span>المتاح للصرف</span> <b>٣٬٨٣٢ ج.م.‏ يوميًا</b></p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="try" class="try" hidden>
+      <div>
+        <h2>جرّبه على شهرك</h2>
+        <p class="lead">ثلاثة أرقام تكفي لترى النتيجة. لا يُحفظ ما تكتبه هنا ولا يُرسل.</p>
+      </div>
+      <form>
+        <label for="have">الفلوس التي معك الآن</label><input id="have" type="number" inputmode="decimal" min="0" max="99999999" step="any" value="9000">
+        <label for="coming">فلوس قادمة هذا الشهر</label><input id="coming" type="number" inputmode="decimal" min="0" max="99999999" step="any" value="1500">
+        <label for="bills">فواتير لم تُدفع بعد</label><input id="bills" type="number" inputmode="decimal" min="0" max="99999999" step="any" value="3600">
+        <output for="have coming bills" data-ok="متاح للصرف كل يوم" data-short="ناقصة قبل نهاية الشهر"><b></b> <span></span></output>
+        <p class="days">الأيام الباقية في الشهر، مع اليوم: <b></b></p>
+        <p class="next">قيدها يحسبها لك كل يوم مما تكتبه. <a href="https://qaydha.sunnysapartment.com/">ابدأ مجانًا</a></p>
+      </form>
+    </section>
+
+    <section class="story" id="more">
+      <div>
+        <h2>مفيش فاتورة هتتنسي</h2>
+        <p class="lead">كل الفواتير والاشتراكات في قائمة واحدة، لكل منها موعدها القادم. سجّل الدفع وتجد فاتورة الشهر التالي في مكانها. والمتأخر يظهر بالأحمر.</p>
+        <p class="lead">والكهرباء والمياه والغاز والإنترنت لها صفحة خاصة.</p>
+      </div>
+      <img class="shot" src="../img/ar-recurring.webp" width="780" height="1688" loading="lazy" alt="قائمة الفواتير، لكل منها المبلغ والموعد القادم وزر تسجيل الدفع">
+    </section>
+
+    <section class="duo">
+      <div>
+        <h2>افتكر مين عليه ليك</h2>
+        <p class="lead">أقرضت صديقًا ٣٠٠٠ ورجع لك ١٢٠٠؟ كل جزء مكتوب، ومعه المتبقي. وكذلك ما عليك أنت.</p>
+        <img class="shot" src="../img/ar-loans.webp" width="780" height="1688" loading="lazy" alt="صفحة السلف: طارق أخذ ٣٠٠٠ جنيه وسدد ١٢٠٠ وبقي عليه ١٨٠٠">
+      </div>
+      <div>
+        <h2>اعرف دورك في الجمعية إمتى</h2>
+        <p class="lead">كم دفعت، ومتى القسط القادم، وفي أي شهر تقبض.</p>
+        <img class="shot" src="../img/ar-gam3ya.webp" width="780" height="1688" loading="lazy" alt="جمعية دُفع منها ٤ شهور من ١٠، والدور في فبراير">
+      </div>
+    </section>
+
+    <section class="story navy">
+      <div>
+        <h2>شوف راحت فين فعلًا</h2>
+        <p class="lead">البقالة والمواصلات والأكل برّه: لكل منها نصيبه من شهرك. شاهد شهرًا واحدًا، أو السنة كلها، أو توقعات الشهور القادمة.</p>
+      </div>
+      <img class="shot" src="../img/ar-reports-dark.webp" width="780" height="1688" loading="lazy" alt="تقرير ديسمبر في الوضع الداكن: الدخل والمصروفات ونصيب كل فئة">
+    </section>
+
+    <section>
+      <h2>وباقي اللي شايله في دماغك</h2>
+      <dl class="rest">
+        <div><dt>المحافظ</dt><dd>النقدي والبطاقات وفودافون كاش، ولكل منها رصيدها.</dd></div>
+        <div><dt>أهداف الادخار</dt><dd>كم تدّخر كل شهر لتصل في الموعد.</dd></div>
+        <div><dt>الأقساط</dt><dd>ما دُفع، وما بقي، وموعد القسط القادم.</dd></div>
+        <div><dt>العمل الحر</dt><dd>عملاؤك ومشاريعك والدفعات التي لم تصل بعد.</dd></div>
+        <div><dt>السيارة</dt><dd>البنزين والإكراميات والصيانة، وكم كيلو يمشي اللتر.</dd></div>
+        <div><dt>العائلة</dt><dd>صفحة لكل فرد، فيها ما تصرفه عليه.</dd></div>
+        <div><dt>القوائم</dt><dd>المشتريات والصيدلية والمهام والملاحظات.</dd></div>
+        <div><dt>التقويم</dt><dd>مواعيد الفلوس والبيت والعمل معًا.</dd></div>
+      </dl>
+    </section>
+
+    <section class="both">
+      <h2>بالعربي، وبالإنجليزي، ومن غير إنترنت</h2>
+      <p class="lead">غيّر اللغة بضغطة واحدة وتنقلب الصفحة كلها معها. لا توجد شبكة؟ اكتب مصروفك، ويُرسل عند عودة الاتصال.</p>
+      <div class="screens">
+        <img src="../img/ar-desktop-dashboard.webp" width="2560" height="1720" loading="lazy" alt="الصفحة الرئيسية على الحاسوب بالعربية">
+        <img src="../img/en-recurring.webp" width="780" height="1688" loading="lazy" alt="صفحة الفواتير على الهاتف بالإنجليزية">
+      </div>
+    </section>
+
+    <section class="private">
+      <h2>فلوسك تخصّك أنت</h2>
+      <dl class="rest">
+        <div><dt>لا علاقة له بحسابك البنكي</dt><dd>أنت من يكتب المبالغ. لا يطلب رقم بطاقة ولا كلمة مرور البنك.</dd></div>
+        <div><dt>دون إعلانات أو تتبّع</dt><dd>ما تكتبه لا يُباع ولا يُشارك.</dd></div>
+        <div><dt>مقفول على حسابك</dt><dd>لا يراه أي حساب آخر. ويمكنك إضافة رمز PIN ليبقى التطبيق مقفولًا على هاتفك أيضًا.</dd></div>
+        <div><dt>تأخذه أو تحذفه متى شئت</dt><dd>نزّل نسخة من بياناتك في أي وقت، أو احذف حسابك وكل ما فيه.</dd></div>
+      </dl>
+      <p><a href="privacy.html">اقرأ صفحة الخصوصية</a></p>
+    </section>
+
+    <section class="start" id="start">
+      <h2>ابدأ في ثلاث خطوات</h2>
+      <ol class="steps">
+        <li><h3>افتحه</h3><p>يعمل في متصفح هاتفك أو حاسوبك. لا تحتاج إلى تنزيل شيء.</p></li>
+        <li><h3>أنشئ حسابًا مجانيًا</h3><p>يكفي بريدك الإلكتروني. لم تقرر بعد؟ اضغط «جرّب النسخة التجريبية» وتجوّل ببيانات نموذجية.</p></li>
+        <li><h3>اكتب أول سطر</h3><p>قهوتك، أو راتبك، أو الفاتورة القادمة. ثم أضف قيدها إلى الشاشة الرئيسية، فيفتح كأي تطبيق.</p></li>
+      </ol>
+      <a class="button solid" href="https://qaydha.sunnysapartment.com/">ابدأ مجانًا</a>
+    </section>
+
+    <section class="questions" id="questions">
+      <h2>أسئلة يطرحها الناس</h2>
+      <div>
+        <details><summary>هل هو مجاني فعلًا؟</summary><p>نعم. لا توجد باقة مدفوعة ولا إعلانات. قيدها مشروع مجتمعي.</p></details>
+        <details><summary>هل يعمل على آيفون وأندرويد؟</summary><p>نعم، في المتصفح على الاثنين، ويمكنك إضافته إلى الشاشة الرئيسية. ونخطط لتطبيقين على App Store وGoogle Play.</p></details>
+        <details><summary>هل أكتب كل شيء بنفسي؟</summary><p>تكتب مصروفاتك وقت حدوثها. أما الفواتير والرواتب والجمعيات فتكتبها مرة واحدة، ويعيدها التطبيق في موعدها.</p></details>
+        <details><summary>هل يمكن استخدام أكثر من عملة؟</summary><p>نعم. اجعل محفظة أو فاتورة بعملة أخرى، وتظهر الإجماليات بعملتك الأساسية.</p></details>
+        <details><summary>ماذا لو توقفت عن استخدامه؟</summary><p>نزّل نسخة من بياناتك من الإعدادات، ثم احذف حسابك من ملفك الشخصي، ويُحذف معه كل ما فيه.</p></details>
+      </div>
+    </section>
+
+    <section class="roadmap" id="roadmap">
+      <h2>القادم</h2>
+      <p class="lead">استخدمه اليوم في المتصفح. والتطبيقان يأتيان بعده، ولم يُحدد موعد بعد.</p>
+      <ol>
+        <li class="done">تطبيق ويب للهاتف والحاسوب <span>جاهز الآن</span></li>
+        <li>تطبيق لآيفون وآيباد <span>مخطط له</span></li>
+        <li>تطبيق لأندرويد <span>مخطط له</span></li>
+      </ol>
+    </section>
+  </main>
+
+  <div class="blue last">
+    <h2><span>قيّدها،</span> <span>وشوف راحت فين.</span></h2>
+    <a class="button" href="https://qaydha.sunnysapartment.com/">ابدأ مجانًا</a>
+    <img src="../img/qaydha-mark-white.svg" width="1142" height="1139" alt="">
+  </div>
+
+  <footer>
+    <p>اسم قيدها وشعارها وهويتها من رسم وتصميم خالد عمر.<br>© 2026 خالد عمر. جميع حقوق الهوية محفوظة، والكود مفتوح.</p>
+    <p><a href="privacy.html">الخصوصية</a><a href="https://github.com/SunnysApartment/qaydha">الكود المصدري</a><a href="https://github.com/SunnysApartment/qaydha/blob/main/CONTRIBUTING.md">شارك</a></p>
+  </footer>
+</body>
+</html>

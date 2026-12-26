@@ -1,0 +1,195 @@
+@import "tailwindcss";
+@source not "../site"; /* the landing page has its own CSS */
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "./fonts.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: var(--font-sans);
+    --font-sans: 'Plus Jakarta Sans Variable', 'IBM Plex Sans Arabic', sans-serif; /* Plus Jakarta Sans has no Arabic letters: they fall to IBM Plex Sans Arabic, while English and numbers stay in Plus Jakarta Sans (brand board) */
+    --color-sidebar-ring: var(--sidebar-ring);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar: var(--sidebar);
+    --color-chart-5: var(--chart-5);
+    --color-chart-4: var(--chart-4);
+    --color-chart-3: var(--chart-3);
+    --color-chart-2: var(--chart-2);
+    --color-chart-1: var(--chart-1);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --color-brand: var(--brand);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Qaydha colours, from the brand board: Primary #103BCB, Accent #4778FF, Dark #101C3D, Background #EEF2FF. */
+:root {
+    --background: #eef2ff;
+    --foreground: #101c3d;
+    --card: #ffffff;
+    --card-foreground: #101c3d;
+    --popover: #ffffff;
+    --popover-foreground: #101c3d;
+    --primary: #103bcb;
+    --primary-foreground: #ffffff;
+    --secondary: #e3e9fb;
+    --secondary-foreground: #101c3d;
+    --muted: #e3e9fb;
+    --muted-foreground: #5b6584;
+    --accent: #dfe7ff;
+    --accent-foreground: #103bcb;
+    --destructive: #dc2626;
+    --border: #dce3f5;
+    --input: #dce3f5;
+    --ring: #103bcb;
+    --chart-1: #103bcb;
+    --chart-2: #facc15;
+    --chart-3: #24c55e;
+    --chart-4: #0ea5a4;
+    --chart-5: #8b5cf6;
+    --radius: 0.625rem;
+    --sidebar: #ffffff;
+    --sidebar-foreground: #101c3d;
+    --sidebar-primary: #103bcb;
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: #dfe7ff;
+    --sidebar-accent-foreground: #103bcb;
+    --sidebar-border: #dce3f5;
+    --sidebar-ring: #103bcb;
+    --brand: #103bcb;
+}
+
+/* Dark: cards in the board's Dark, buttons and links in a lighter Accent (#4778FF itself is too dim on navy). */
+.dark {
+    --background: #0b1430;
+    --foreground: #eef2ff;
+    --card: #101c3d;
+    --card-foreground: #eef2ff;
+    --popover: #101c3d;
+    --popover-foreground: #eef2ff;
+    --primary: #6f93ff;
+    --primary-foreground: #0b1430;
+    --secondary: #1a2a57;
+    --secondary-foreground: #eef2ff;
+    --muted: #1a2a57;
+    --muted-foreground: #a3aecb;
+    --accent: #17307f;
+    --accent-foreground: #dfe7ff;
+    --destructive: oklch(0.704 0.191 22.216);
+    --border: #1c2a55;
+    --input: #2a3a6e;
+    --ring: #6f93ff;
+    --chart-1: #6f93ff;
+    --chart-2: #facc15;
+    --chart-3: #24c55e;
+    --chart-4: #0ea5a4;
+    --chart-5: #8b5cf6;
+    --sidebar: #101c3d;
+    --sidebar-foreground: #eef2ff;
+    --sidebar-primary: #6f93ff;
+    --sidebar-primary-foreground: #0b1430;
+    --sidebar-accent: #17307f;
+    --sidebar-accent-foreground: #dfe7ff;
+    --sidebar-border: #1c2a55;
+    --sidebar-ring: #6f93ff;
+    --brand: #0c2c99;
+}
+
+/* The blue app bars (top bar, side menu): their contents re-read these colours, so links and buttons turn light. */
+.brand-bar {
+    --background: var(--brand);
+    --foreground: #ffffff;
+    --muted: rgb(255 255 255 / 0.14);
+    --muted-foreground: #c7d2ff;
+    --accent: rgb(255 255 255 / 0.14);
+    --accent-foreground: #ffffff;
+    --border: #2a52d6;
+    --sidebar: var(--brand);
+    --ring: #facc15;
+}
+.dark .brand-bar {
+    --border: #0a2380;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    /* Thin scroll bars in the theme's colours (on the blue bars too) instead of the system's grey track. */
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in oklab, var(--foreground) 25%, transparent) transparent;
+    }
+  /* The same for Safari, which reads only these. */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+    }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+    }
+  ::-webkit-scrollbar-thumb {
+    border-radius: 9999px;
+    background: color-mix(in oklab, var(--foreground) 25%, transparent);
+    }
+  body {
+    @apply bg-background text-foreground;
+    }
+  html {
+    @apply font-sans;
+    }
+  /* iPhone Safari sizes native date fields to their text and centres it: fill the field and start-align the value. */
+  input[type='date'] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    min-width: 0;
+    }
+  input[type='date']::-webkit-date-and-time-value {
+    text-align: start;
+    }
+}
+/* The guided tour: everything but the step's element dimmed, and each step's card easing in (Onboarding.tsx). */
+.tour-hole {
+  box-shadow: 0 0 0 9999px rgb(0 0 0 / 0.55);
+}
+@keyframes tour-in {
+  from { opacity: 0; transform: translateY(4px) scale(0.97); }
+}
+@keyframes tour-fade {
+  from { opacity: 0; }
+}
+.tour-card {
+  animation: tour-in 200ms cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tour-card {
+    animation-name: tour-fade;
+  }
+}
